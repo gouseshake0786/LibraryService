@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LibraryService.Tests/LibraryService.Tests.csproj" />
+  <Project Path="LibraryService.WebAPI/LibraryService.WebAPI.csproj" />
+</Solution>

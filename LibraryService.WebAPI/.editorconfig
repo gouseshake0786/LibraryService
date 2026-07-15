@@ -1,0 +1,75 @@
+root = true
+
+[*]
+indent_size = 4
+indent_style = space
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.cs]
+# Essential .NET coding conventions
+dotnet_style_qualification_for_field = false:error
+dotnet_style_qualification_for_property = false:error
+dotnet_style_qualification_for_method = false:error
+dotnet_style_qualification_for_event = false:error
+
+# Expression-level preferences
+dotnet_style_object_initializer = true:error
+dotnet_style_collection_initializer = true:error
+dotnet_style_coalesce_expression = true:error
+dotnet_style_null_propagation = true:error
+
+# C# expression-level preferences
+csharp_prefer_braces = true:error
+csharp_prefer_simple_using_statement = true:error
+csharp_style_deconstructed_variable_declaration = true:error
+csharp_prefer_simple_default_expression = true:error
+
+# C# expression-bodied members
+csharp_style_expression_bodied_properties = true:error
+csharp_style_expression_bodied_indexers = true:error
+csharp_style_expression_bodied_accessors = true:error
+
+# Pattern matching preferences
+csharp_style_pattern_matching_over_is_with_cast_check = true:error
+csharp_style_pattern_matching_over_as_with_null_check = true:error
+
+# Null-checking preferences
+csharp_style_throw_expression = true:error
+csharp_style_conditional_delegate_call = true:error
+
+# Allow 'var' for built-in types like int, string, etc.
+csharp_style_var_for_built_in_types = true:suggestion
+
+# Allow 'var' when the type is obvious (like 'var stream = new FileStream(...)')
+csharp_style_var_when_type_is_apparent = true:suggestion
+
+# Disallow 'var' when the type is not clear from the right-hand side
+csharp_style_var_elsewhere = false:warning
+
+# Expression-level preferences
+csharp_prefer_inferred_tuple_names = true:error
+csharp_prefer_inferred_anonymous_type_member_names = true:error
+
+# Unused imports - Remove unused using statements
+dotnet_style_unused_using_directive = true:error
+
+# StyleCop Analyzer rules - Disable problematic rules
+dotnet_diagnostic.SA1633.severity = none
+dotnet_diagnostic.SA1200.severity = none
+dotnet_diagnostic.SA1101.severity = none
+dotnet_diagnostic.SA1600.severity = none
+dotnet_diagnostic.CA1052.severity = none
+
+# StyleCop / analyzers: common conventions for existing ASP.NET code
+dotnet_diagnostic.SA0001.severity = none
+dotnet_diagnostic.SA1309.severity = none
+dotnet_diagnostic.SA1201.severity = none
+dotnet_diagnostic.SA1402.severity = none
+dotnet_diagnostic.CA1716.severity = none
+dotnet_diagnostic.CA2007.severity = none
+dotnet_diagnostic.CA2234.severity = none
+dotnet_diagnostic.CA1062.severity = none
+dotnet_diagnostic.CA1860.severity = none
